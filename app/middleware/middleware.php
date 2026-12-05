@@ -8,6 +8,7 @@ class middleware
         $route = ROUTES[$uri];
 
         if (!isset($route["allowed"])) return;
+        session_start();
         if (!isset($_SESSION["u"])) exit(http_response_code(401));
 
         $allowed = explode(",", $route["allowed"]);

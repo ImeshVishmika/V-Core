@@ -1,8 +1,8 @@
-# FrameWork 🚀
+# V-Core 🚀
 
 ### A lightweight PHP framework built from the ground up
 
-**FrameWork** is a custom PHP framework project focused on understanding and implementing the core mechanisms behind modern web applications. It explores how HTTP requests can be mapped to controllers and actions through a structured routing system, with an emphasis on modularity, reflection, and PHP's native language features.
+**V-Core** is a custom PHP framework project focused on understanding and implementing the core mechanisms behind modern web applications. It explores how HTTP requests can be mapped to controllers and actions through a structured routing system, with an emphasis on modularity, reflection, and PHP's native language features.
 
 Rather than relying entirely on an existing framework, this project provides an opportunity to explore the engineering decisions that make a framework work internally.
 

@@ -259,7 +259,7 @@ class customers
                 $user_data = $user_rs->fetch_assoc();
                 $_SESSION["u"] = [
                     "email" => $user_data["email"],
-                    "role" => "user",
+                    "role" => "admin",
                 ];
 
                 if ($data["rememberMe"] == 1) {

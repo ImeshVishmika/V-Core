@@ -13,6 +13,14 @@
         "method": "loadProducts",
         "Filepath": "D:\\Desktop\\FrameWork/app/controllers\\Api\\ProductController.php"
     },
+    "/api/product/add": {
+        "path": "/add",
+        "httpMethod": "POST",
+        "class": "ProductController",
+        "method": "addProducts",
+        "Filepath": "D:\\Desktop\\FrameWork/app/controllers\\Api\\ProductController.php",
+        "allowed": "admin"
+    },
     "/api/user/logIn": {
         "path": "/logIn",
         "httpMethod": "POST",

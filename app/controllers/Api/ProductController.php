@@ -20,6 +20,13 @@ class productController
         $this->product->load();
     }
 
+    #[Route('/add','POST')]
+    #[Allowed('admin')]
+    public  function addProducts()
+    {
+        //$this->product->load();
+    }
+
 
     public  function loadModels()
     {
